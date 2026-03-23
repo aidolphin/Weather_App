@@ -9,7 +9,10 @@ import pycountry
 
 app = Flask(__name__)
 
-API_KEY = "cebd89704b7490fa353bdddb8303aaeb"
+# add your OpenWeatherMap API key here
+#create from openweathermap.org
+
+API_KEY = "4a0d54e3d5e62026af5d5e51844ef022"
 BASE_URL = "https://api.openweathermap.org/data/2.5/weather"
 
 
